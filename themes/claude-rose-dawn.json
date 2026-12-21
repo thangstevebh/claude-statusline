@@ -1,0 +1,63 @@
+{
+  "name": "Claude Rosé Dawn",
+  "base": "light",
+  "overrides": {
+    "text": "#575279",
+    "inverseText": "#faf4ed",
+    "inactive": "#797593",
+    "inactiveShimmer": "#9893a5",
+    "subtle": "#9893a5",
+    "promptBorder": "#9893a5",
+    "promptBorderShimmer": "#cecacd",
+
+    "claude": "#d97757",
+    "claudeShimmer": "#eba68c",
+    "clawd_body": "#d97757",
+    "briefLabelClaude": "#c15f3c",
+    "briefLabelYou": "#286983",
+    "fastMode": "#c15f3c",
+    "fastModeShimmer": "#eba68c",
+
+    "permission": "#286983",
+    "permissionShimmer": "#56949f",
+    "claudeBlue_FOR_SYSTEM_SPINNER": "#286983",
+    "claudeBlueShimmer_FOR_SYSTEM_SPINNER": "#56949f",
+    "suggestion": "#286983",
+    "remember": "#286983",
+    "ide": "#286983",
+    "planMode": "#2a7a7a",
+    "background": "#2a7a7a",
+
+    "autoAccept": "#907aa9",
+    "autoAcceptShimmer": "#b9a9cc",
+    "skill": "#907aa9",
+    "merged": "#907aa9",
+    "effortUltra": "#907aa9",
+    "bashBorder": "#b4637a",
+
+    "success": "#2e7c4c",
+    "error": "#a84b3a",
+    "warning": "#9a6a12",
+    "warningShimmer": "#ea9d34",
+
+    "rate_limit_fill": "#286983",
+    "rate_limit_empty": "#dfdad9",
+
+    "userMessageBackground": "#f2e9e1",
+    "userMessageBackgroundHover": "#f4ede8",
+    "composerSidebarBackground": "#fffaf3",
+    "selectionBg": "#dfdad9",
+    "bashMessageBackgroundColor": "#f6e8e8",
+    "memoryBackgroundColor": "#e7eff0",
+
+    "red_FOR_SUBAGENTS_ONLY": "#b4637a",
+    "blue_FOR_SUBAGENTS_ONLY": "#286983",
+    "green_FOR_SUBAGENTS_ONLY": "#2e7c4c",
+    "yellow_FOR_SUBAGENTS_ONLY": "#b07d1f",
+    "purple_FOR_SUBAGENTS_ONLY": "#907aa9",
+    "orange_FOR_SUBAGENTS_ONLY": "#d97757",
+    "pink_FOR_SUBAGENTS_ONLY": "#d7827e",
+    "cyan_FOR_SUBAGENTS_ONLY": "#56949f",
+    "chromeYellow": "#ea9d34"
+  }
+}

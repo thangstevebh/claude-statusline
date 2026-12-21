@@ -1,0 +1,11 @@
+.DS_Store
+*.png
+*.aseprite
+*.zip
+frames-*.json
+statusline/cat/grey/
+statusline/cat/ginger/
+statusline/cat/grey_white/
+statusline/.cache/
+mods/*/state/
+mods/*/.claude-plugin/types/

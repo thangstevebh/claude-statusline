@@ -1,0 +1,6 @@
+{
+  "name": "office-map",
+  "version": "0.1.0",
+  "description": "Feeds the status line's Office row and runs its pixel cat: picks the cat's pose from what the session is doing and swaps its frames up to four times a second.",
+  "types": "./types/index.d.ts"
+}
