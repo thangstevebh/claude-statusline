@@ -2,12 +2,7 @@
 
 A status line for [Claude Code](https://claude.com/claude-code) on macOS: model, context, limits and git at a glance, a block clock, and a pixel cat that acts out what Claude is doing.
 
-```
-● You (you@example.com) │ ~/projects/app                                       (cat)   ▀█  █▀█ ▄ █▀▀ ▀▀█
-◈ Opus 5.5 │ ◆ high │ Context 23% ██░░░░░░░░░░ 46k╱200k │ Cache ◷ 52m                   █  ▀▀█ ▄ ▀▀█   █
-Limits 5h 30% ███░░░┃░░░ ↺21:54 │ 7d 40% ████░┃░░░░ ↺Fri 07:17 │ $1.20 · 10m            ▀▀▀ ▀▀▀   ▀▀▀   ▀
-⎇ main* ↑1 │ +120 -14 │ ✻ Office  ▐▛█▜▌ Claude ⠹                                        2026/12/21
-```
+![The status line: account, model, context, limits and git on the left, a pixel cat and a block clock on the right](docs/statusline.png)
 
 - **Line 1:** account, session name, folder.
 - **Line 2:** model, effort, context used, and how long the prompt cache stays warm.

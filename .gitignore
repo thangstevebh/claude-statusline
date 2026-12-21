@@ -1,5 +1,6 @@
 .DS_Store
 *.png
+!docs/*.png
 *.aseprite
 *.zip
 frames-*.json
